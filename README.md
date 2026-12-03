@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Divyansh0208-dev/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0162-find-peak-element](https://github.com/Divyansh0208-dev/DSA/tree/master/0162-find-peak-element) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Divyansh0208-dev/DSA/tree/master/0628-maximum-product-of-three-numbers) |
+| [0682-baseball-game](https://github.com/Divyansh0208-dev/DSA/tree/master/0682-baseball-game) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Divyansh0208-dev/DSA/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Divyansh0208-dev/DSA/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Divyansh0208-dev/DSA/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0682-baseball-game](https://github.com/Divyansh0208-dev/DSA/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/Divyansh0208-dev/DSA/tree/master/0844-backspace-string-compare) |
 | [3477-fruits-into-baskets-ii](https://github.com/Divyansh0208-dev/DSA/tree/master/3477-fruits-into-baskets-ii) |
 ## Ordered Set
@@ -109,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0682-baseball-game](https://github.com/Divyansh0208-dev/DSA/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/Divyansh0208-dev/DSA/tree/master/0844-backspace-string-compare) |
 | [1021-remove-outermost-parentheses](https://github.com/Divyansh0208-dev/DSA/tree/master/1021-remove-outermost-parentheses) |
 ## Bracket Sequences
