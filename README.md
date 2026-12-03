@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/Divyansh0208-dev/DSA/tree/master/0033-search-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/Divyansh0208-dev/DSA/tree/master/0162-find-peak-element) |
+| [0367-valid-perfect-square](https://github.com/Divyansh0208-dev/DSA/tree/master/0367-valid-perfect-square) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Divyansh0208-dev/DSA/tree/master/2089-find-target-indices-after-sorting-array) |
 | [3477-fruits-into-baskets-ii](https://github.com/Divyansh0208-dev/DSA/tree/master/3477-fruits-into-baskets-ii) |
 ## Segment Tree
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Divyansh0208-dev/DSA/tree/master/0002-add-two-numbers) |
+| [0367-valid-perfect-square](https://github.com/Divyansh0208-dev/DSA/tree/master/0367-valid-perfect-square) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Divyansh0208-dev/DSA/tree/master/0628-maximum-product-of-three-numbers) |
 | [0836-rectangle-overlap](https://github.com/Divyansh0208-dev/DSA/tree/master/0836-rectangle-overlap) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Divyansh0208-dev/DSA/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
