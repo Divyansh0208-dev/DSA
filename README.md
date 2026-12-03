@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Divyansh0208-dev/DSA/tree/master/0001-two-sum) |
+| [0290-word-pattern](https://github.com/Divyansh0208-dev/DSA/tree/master/0290-word-pattern) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Divyansh0208-dev/DSA/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Counting Sort
 |  |
@@ -79,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0290-word-pattern](https://github.com/Divyansh0208-dev/DSA/tree/master/0290-word-pattern) |
 | [0844-backspace-string-compare](https://github.com/Divyansh0208-dev/DSA/tree/master/0844-backspace-string-compare) |
 | [1021-remove-outermost-parentheses](https://github.com/Divyansh0208-dev/DSA/tree/master/1021-remove-outermost-parentheses) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Divyansh0208-dev/DSA/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
